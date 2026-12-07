@@ -1,0 +1,40 @@
+# ============================================================
+# .ruff.toml (ALL-PY-SRC-REPOS)
+# ============================================================
+# Updated: 2026-12-06
+#
+# WHAT: Settings for Ruff, which checks and formats Python code.
+#
+# WHY: Catch real mistakes early and keep code readable,
+#      without arguing about style. The formatter owns layout.
+#
+# REQ: Use Ruff's default rules, maintained by Astral,
+#      plus a few docstring rules: every module, class,
+#      and function explains what it does.
+#
+# OBS: VS Code shows Ruff problems while you edit.
+#      The git hooks run the same checks before each commit.
+#
+# HOW: uv run ruff check .
+#      uv run ruff format .
+# ============================================================
+
+[lint]
+extend-select = [
+    "D1",   # WHY: Modules, classes, and functions have docstrings.
+    "D417", # WHY: An Args section lists every argument.
+    "D419", # WHY: Docstrings are not empty.
+]
+# OBS: Other docstring rules (blank lines, punctuation, layout) are off.
+
+[lint.isort]
+force-sort-within-sections = true # WHY: Sort imports alphabetically within each group.
+
+[lint.per-file-ignores]
+"src/**/__init__.py" = ["F401"] # WHY: Package files may re-export imports.
+"src/**/_version.py" = ["ALL"]  # WHY: Generated file.
+"tests/**/*.py" = ["D", "B018"] # WHY: Test names explain the test.
+"notebooks/**" = ["D"]          # WHY: Notebooks explain themselves in Markdown cells.
+
+[lint.pydocstyle]
+convention = "google" # WHY: Google-style docstrings (Args:, Returns:).

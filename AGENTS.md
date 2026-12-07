@@ -9,7 +9,7 @@
 
 - Use **uv** for all environment, dependency, and run commands in this repo.
 - Do **not** recommend or use `pip install ...` as the primary workflow.
-- This repo targets **Python 3.14**, pinned via uv.
+- This repo targets **Python 3.15** (see .python-version).
 - Commands and guidance must work on Windows, macOS, and Linux.
 - If shell-specific commands are unavoidable, provide both:
   - PowerShell (Windows)
@@ -19,29 +19,29 @@
 
 - Install **uv** using the official method for your OS.
 - Keep uv current.
-- Pin Python 3.14 for this project using uv.
-- Sync dependencies (dev + docs) and upgrade.
+- Install the project's Python version using uv.
+- Sync dependencies (dev + docs).
 
 ```shell
 uv self update
-uv python pin 3.14
-uv sync --extra dev --extra docs --upgrade
+uv python install
+uv sync
 
-uvx pre-commit install
+uvx prek install --force
 ```
 
 ## Common Tasks
 
 Run all commands via **uv**.
 
-Lint / format using pre-commit:
+Lint / format using the Git hooks (prek):
 
 ```shell
-git add -A
-uvx pre-commit run --all-files
+git add .
+uvx prek run --all-files
 # repeat if changes were made
-git add -A
-uvx pre-commit run --all-files
+git add .
+uvx prek run --all-files
 ```
 
 Run checks and build documentation:
@@ -49,14 +49,14 @@ Run checks and build documentation:
 ```shell
 uv run ruff format .
 uv run ruff check . --fix
-uv run python -m pyright
+uv run ty check
 uv run python -m pytest
 uv run python -m zensical build
 ```
 
-## pre-commit
+## Git Hooks
 
-- pre-commit runs only on tracked / staged files.
+- prek runs the hooks in prek.toml on tracked / staged files.
 - Developers should `git add -A` files before expecting hooks to run.
 
 ## Kafka 4.2
@@ -67,7 +67,7 @@ listed in `pyproject.toml`.
 ## Kafka Instructions
 
 Kafka instructions are available at
-[kafka](https://denisecase.github.io/pro-analytics-02/kafka/).
+[kafka](https://applied-python.github.io/kafka/).
 
 ## Many Terminals
 

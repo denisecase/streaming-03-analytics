@@ -3,13 +3,11 @@
 This site provides documentation for this project.
 Use the navigation to explore module-specific materials.
 
-## How-To Guide
+## Professional Workflow
 
-Many instructions are common to all our projects.
-
-See
-[⭐ **Workflow: Apply Example**](https://denisecase.github.io/pro-analytics-02/workflow-b-apply-example-project/)
-to get these projects running on your machine.
+Follow the [**EPIC Workflows**](https://applied-python.github.io/epic/)
+to get a project like this running on your machine and make it yours.
+For Kafka tasks, use the [**Kafka guide**](https://applied-python.github.io/kafka/).
 
 ## Project Documentation Pages (docs/)
 

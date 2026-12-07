@@ -1,8 +1,11 @@
 # streaming-03-analytics
 
 [![API Reference](https://img.shields.io/badge/API--Utils-datafun--streaming-purple)](https://denisecase.github.io/datafun-streaming/api/)
-[![Workflow Guide](https://img.shields.io/badge/Pro--Guide-pro--analytics--02-green)](https://denisecase.github.io/pro-analytics-02/workflow-b-apply-example-project/)
-[![Python 3.14](https://img.shields.io/badge/python-3.14%2B-blue?logo=python)](./pyproject.toml)
+[![EPIC Workflows](https://img.shields.io/badge/EPIC--Workflows-epic-green)](https://applied-python.github.io/epic/)
+[![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](./pyproject.toml)
+[![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
+[![ty type checked](https://img.shields.io/badge/ty-type_checked-2F80ED)](https://docs.astral.sh/ty/)
+[![Zensical docs](https://img.shields.io/badge/Zensical-docs-purple)](https://zensical.org/)
 [![MIT](https://img.shields.io/badge/license-see%20LICENSE-yellow.svg)](./LICENSE)
 
 > Streaming data analytics: validate and summarize messages.
@@ -17,6 +20,11 @@ understanding the logic,
 and pushing work to a shared repository.
 Each project follows the structure of professional Python projects.
 We learn by doing.
+
+## First, Get Ready
+
+Complete [Setup](https://applied-python.github.io/setup/)
+and [Install Kafka](https://applied-python.github.io/kafka/install-kafka/).
 
 ## This Project
 
@@ -41,17 +49,24 @@ You'll work with just these areas:
 - **pyproject.toml** - update authorship & links
 - **zensical.toml** - update authorship & links
 
-## Instructions
+## Explore This Project
 
 Follow the
-[step-by-step workflow guide](https://denisecase.github.io/pro-analytics-02/workflow-b-apply-example-project/)
-to complete:
+[E Workflow](https://applied-python.github.io/epic/)
+carefully.
+Use the [Kafka guide](https://applied-python.github.io/kafka/)
+to start Kafka and manage the terminals.
 
-1. Phase 1. **Start & Run**
-2. Phase 2. **Change Authorship**
-3. Phase 3. **Read & Understand**
-4. Phase 4. **Modify**
-5. Phase 5. **Apply**
+Why? Because getting a Python project running your
+machine requires many parts working together -
+and once it runs, it makes everything else possible.
+
+## Make It Yours
+
+To continue with the
+[EPIC Workflows](https://applied-python.github.io/epic/),
+see [Project Instructions](docs/project-instructions.md)
+for a suggested technical modification and custom project ideas.
 
 ## Challenges
 
@@ -62,7 +77,7 @@ Working through issues is part of implementing professional projects.
 
 ## Success
 
-After completing Phase 1. **Start & Run**, you'll have your own GitHub project
+After completing the E Workflow, you'll have your own GitHub project
 running with Kafka.
 
 Use four named terminals:
@@ -110,11 +125,11 @@ code .
 ### In VS Code Terminal 1: Start Kafka (kafka)
 
 For full instructions see
-[**start kafka**](https://denisecase.github.io/pro-analytics-02/kafka/start-kafka/).
+[**start kafka**](https://applied-python.github.io/kafka/start-kafka/).
 
 If any command fails,
 repeat the steps at
-[**install kafka**](https://denisecase.github.io/pro-analytics-02/kafka/install-kafka/)
+[**install kafka**](https://applied-python.github.io/kafka/install-kafka/)
 until starting up is reliable.
 
 Open a new VS Code terminal. Rename it `kafka`.
@@ -155,7 +170,7 @@ bin/kafka-server-start.sh config/server.properties
 ### In VS Code terminal 2: Create Topic (topics)
 
 For full instructions see
-[**create topic**](https://denisecase.github.io/pro-analytics-02/kafka/create-topic/).
+[**create topic**](https://applied-python.github.io/kafka/create-topic/).
 
 The topic name must match the name defined in your
 `.env` file (copy `.env.example` to `.env`).
@@ -186,16 +201,15 @@ Run the commands one at a time.
 # uv cache clean
 
 uv self update
-uv python pin 3.14
-uv sync --extra dev --extra docs --upgrade
+uv python install
+uv sync
 
-uvx pre-commit install
-
-git add -A
-uvx pre-commit run --all-files
-# repeat if changes were made
-git add -A
-uvx pre-commit run --all-files
+uvx prek install --force
+git add .
+uvx prek run --all-files
+# repeat if changes were made (try the UP ARROW)
+git add .
+uvx prek run --all-files
 
 # run the producer
 clear
@@ -204,7 +218,7 @@ uv run python -m streaming.kafka_producer_case
 # do chores
 uv run ruff format .
 uv run ruff check . --fix
-uv run python -m pyright
+uv run ty check
 uv run python -m pytest
 uv run python -m zensical build
 
@@ -227,7 +241,7 @@ uv run python -m streaming.kafka_consumer_case
 ```
 
 To start fresh, see
-[manage topics](https://denisecase.github.io/pro-analytics-02/kafka/manage-topics/)
+[manage topics](https://applied-python.github.io/kafka/manage-topics/)
 to delete the topic and recreate it.
 
 </details>
@@ -238,7 +252,7 @@ to delete the topic and recreate it.
 - Use `CTRL+f` to find (and replace) text within a file.
 - You do not need to add to or modify `tests/`. They are provided for example only.
 - Many files are silent helpers. Explore as you like, but nothing is required.
-- You do NOT not to understand everything; understanding builds naturally over time.
+- You do NOT need to understand everything; understanding builds naturally over time.
 
 ## Troubleshooting >>> or
 
