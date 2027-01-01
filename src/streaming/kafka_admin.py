@@ -45,8 +45,8 @@ from datafun_streaming.kafka.kafka_admin_utils import (
 )
 from datafun_streaming.kafka.kafka_connection_utils import verify_kafka_connection
 from datafun_streaming.kafka.kafka_settings import KafkaSettings
-from datafun_toolkit.logger import get_logger, log_header
 from dotenv import load_dotenv
+from privacy_logger.logger import get_logger, log_header
 
 # === CONFIGURE LOGGER ===
 

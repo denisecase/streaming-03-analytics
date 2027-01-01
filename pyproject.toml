@@ -50,7 +50,7 @@ dependencies = [
     # REQ.DEPS: External packages used by the project code.
     "confluent-kafka",   # WHY: Kafka client library for Python.
     "datafun-streaming", # WHY: Shared streaming code and types.
-    "datafun-toolkit",   # WHY: Custom utility library for privacy-aware logging.
+    "privacy-logger",   # WHY: Custom utility library for privacy-aware logging.
     "duckdb",            # WHY: In-process database for storing and querying results.
     "matplotlib",        # WHY: Foundational plotting library for data visualization.
     "python-dotenv",     # WHY: Load settings from a local .env file.

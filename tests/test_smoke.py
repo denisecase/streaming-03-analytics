@@ -8,14 +8,14 @@ OBS: You do not need to read or modify this file.
      It exists so that `uv run python -m pytest` passes.
 """
 
-from streaming import kafka_consumer_case, kafka_producer_case
+from streaming import kafka_consumer, kafka_producer
 
 
 def test_consumer_module_imports() -> None:
     """Consumer module should import without running Kafka operations."""
-    assert kafka_consumer_case is not None
+    assert kafka_consumer is not None
 
 
 def test_producer_module_imports() -> None:
     """Producer module should import without running Kafka operations."""
-    assert kafka_producer_case is not None
+    assert kafka_producer is not None

@@ -1,4 +1,4 @@
-"""src/streaming/kafka_producer_case.py - Kafka producer example.
+"""src/streaming/kafka_producer.py - Kafka producer example.
 
 Reads sales from data/sales.csv,
 validates them against the data contract,
@@ -16,7 +16,7 @@ Date: 2026-05
 
 Terminal command to run this file from the root project folder:
 
-    uv run python -m streaming.kafka_producer_case
+    uv run python -m streaming.kafka_producer
 
 OBS:
   Don't edit this file - it should remain a working example.
@@ -45,17 +45,17 @@ from datafun_streaming.kafka.kafka_producer_utils import (
     produce_kafka_message,
 )
 from datafun_streaming.kafka.kafka_settings import KafkaSettings
-from datafun_toolkit.logger import get_logger, log_header, log_path
 from dotenv import load_dotenv
+from privacy_logger.logger import get_logger, log_header, log_path
 
 from streaming.core.utils import log_env_vars
-from streaming.data_validation.data_contract_case import (
+from streaming.data_validation.data_contract import (
     PRODUCTS_REQUIRED_FIELDS,
     REGIONS_REQUIRED_FIELDS,
     REJECTED_SALES_FIELDNAMES,
     validate_sale_record,
 )
-from streaming.data_validation.data_validation_case import (
+from streaming.data_validation.data_validation import (
     add_validation_errors,
     make_lookup_set,
     validate_reference_records,

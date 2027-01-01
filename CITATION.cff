@@ -55,8 +55,8 @@ keywords:
   - open-source
   - uv
   - ruff
-  - pre-commit
-  - pyright
+  - prek
+  - ty
   - hatchling
   - zensical
 

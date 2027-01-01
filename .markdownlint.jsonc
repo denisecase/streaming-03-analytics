@@ -1,7 +1,12 @@
 // ============================================================
-// .markdownlint.jsonc (ALL-REPOS)
+// SHARED STANDARD: DO NOT EDIT WITHOUT EXPLICIT AUTHORIZATION
+// SOURCE: https://github.com/pup-pack/templates
 // ============================================================
-// Updated: 2026-12-06
+// .markdownlint.jsonc (ALL-REPOS)
+// REQ: To keep local changes, add CUSTOM to the line above.
+//      pup-up will then skip updates to this file.
+// ============================================================
+// Updated: 2026-12-31
 //
 // WHAT: Settings for the VS Code markdownlint extension,
 //       which flags Markdown formatting problems while you edit.
