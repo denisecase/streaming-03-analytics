@@ -45,22 +45,13 @@ These results are your baseline for comparison.
 
 ## Perform a First Technical Modification
 
-Copy the consumer file:
+Open the consumer file:
 
 ```text
 src/streaming/kafka_consumer.py
 ```
 
-Rename your copy:
-
-```text
-src/streaming/kafka_consumer_yourname.py
-```
-
-Use your name or any professional alias, in lowercase with underscores.
-For full credit, include it in the name of each code file you create.
-
-Run your copied file and make one small change.
+Make one small change and run it again.
 
 Good options include:
 
@@ -79,10 +70,9 @@ You can leave the producer unchanged.
 
 To customize the producer:
 
-1. Copy `src/streaming/kafka_producer.py`.
-2. Rename it `src/streaming/kafka_producer_yourname.py`.
-3. Change the message source or message fields.
-4. Run the full pipeline again.
+1. Open `src/streaming/kafka_producer.py`.
+2. Change the message source or message fields.
+3. Run the full pipeline again.
 
 ## Implement a Custom Project (Using These Techniques)
 

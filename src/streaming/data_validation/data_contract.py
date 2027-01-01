@@ -10,10 +10,9 @@ The reusable validation helpers live in core/validation_utils.py.
 The domain-specific field rules and validate_sale_record live here.
 
 OBS:
-  Don't edit this file - it should remain a working example.
-  Copy it, rename it data_contract_yourname.py, and modify your copy
-  to adapt the rules for a different domain.
-  Then, import from your data_contract instead.
+  This file is part of the working example project.
+  First, run and understand the example as provided.
+  When you take ownership of the project, adapt this file to your new problem.
 """
 
 # === DECLARE IMPORTS ===

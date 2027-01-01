@@ -38,7 +38,7 @@ version = "0.3.0"
 # === 2. PROJECT ATTRIBUTION ===
 
 requires-python = ">=3.15"
-license = "MIT"
+license = "MIT-0"
 license-files = ["LICENSE"]
 
 # === 3. PROJECT RUNTIME ===

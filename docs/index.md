@@ -40,3 +40,36 @@ Replace this with a description of what you expected would happen.
 Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
+
+## Custom Project
+
+Complete the sections that fit this project.
+Leave the others for later.
+
+### Scenario
+
+Replace this with the events you are streaming and why they matter.
+
+### Messages
+
+Replace this with the fields in each message.
+
+### Producer and Consumer
+
+Replace this with what your producer sends and what your consumer does.
+
+### Validation and Derived Fields
+
+Replace this with the rules you check and the values you calculate.
+
+### Live Chart
+
+Replace this with what your chart shows as messages arrive.
+
+### Storage
+
+Replace this with what you store and a question it can answer.
+
+### Insights
+
+Replace this with what you learned from the stream.

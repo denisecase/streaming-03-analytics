@@ -6,10 +6,9 @@ Generic validation helpers live in datafun-streaming.
 Add domain-specific validators here as requirements evolve.
 
 OBS:
-  Don't edit this file - it should remain a working example.
-  Copy it, rename it data_validation_yourname.py, and modify your copy.
-  Change __all__ to export your custom validators.
-  Then, import your custom validators from your file.
+  This file is part of the working example project.
+  First, run and understand the example as provided.
+  When you take ownership of the project, adapt this file to your new problem.
 """
 
 # === DECLARE IMPORTS ===

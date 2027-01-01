@@ -1,4 +1,4 @@
-"""src/streaming/admin.py - Kafka topic management example.
+"""src/streaming/kafka_admin.py - Kafka topic management example.
 
 Creates, inspects, and optionally deletes Kafka topics.
 
@@ -11,17 +11,18 @@ Run this AFTER to delete the topic and start fresh.
 Terminal commands to run from the root project folder:
 
   Create the topic (safe to run repeatedly):
-    uv run python -m streaming.admin
+    uv run python -m streaming.kafka_admin
 
   Delete the topic and recreate it (start fresh):
-    uv run python -m streaming.admin --recreate
+    uv run python -m streaming.kafka_admin --recreate
 
   Delete the topic only:
-    uv run python -m streaming.admin --delete
+    uv run python -m streaming.kafka_admin --delete
 
 OBS:
-  Don't edit this file - it should remain a working example.
-  Copy it, rename it admin_yourname.py, and modify your copy.
+  This file is part of the working example project.
+  First, run and understand the example as provided.
+  When you take ownership of the project, adapt this file to your new problem.
 
 NOTE ON KAFKA STARTUP NOISE:
   You may see lines like:
@@ -146,7 +147,9 @@ def main() -> None:
 
     if topic_exists(admin, settings.topic):
         LOG.info(f"Topic {settings.topic!r} already exists. No action needed.")
-        LOG.info("To start fresh, run:  uv run python -m streaming.admin --recreate")
+        LOG.info(
+            "To start fresh, run:  uv run python -m streaming.kafka_admin --recreate"
+        )
     else:
         LOG.info(f"Creating topic {settings.topic!r} ...")
         try:

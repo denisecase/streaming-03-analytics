@@ -19,8 +19,9 @@ Terminal command to run this file from the root project folder:
     uv run python -m streaming.kafka_producer
 
 OBS:
-  Don't edit this file - it should remain a working example.
-  Copy it, rename it producer_yourname.py, and modify your copy.
+  This file is part of the working example project.
+  First, run and understand the example as provided.
+  When you take ownership of the project, adapt this file to your new problem.
 """
 
 # === DECLARE IMPORTS ===

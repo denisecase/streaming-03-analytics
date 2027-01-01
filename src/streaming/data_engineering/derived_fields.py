@@ -18,8 +18,7 @@ Author: Denise Case
 Date: 2026-05
 
 OBS:
-  You can add functions and extend this file OR
-  copy it to your own module and modify your copy.
+  You can add functions and extend this file.
 """
 
 # === DECLARE IMPORTS ===
